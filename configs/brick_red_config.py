@@ -22,7 +22,7 @@ com = {
     },
     'released': True,
     'documented': True,
-    'discontinued': False,
+    'discontinued': True, # replaced by HAT Brick and HAT Zero Brick
     'features': [
         'device',
         'brick_get_identity'

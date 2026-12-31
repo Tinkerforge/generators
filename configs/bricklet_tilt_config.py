@@ -22,7 +22,7 @@ com = {
     },
     'released': True,
     'documented': True,
-    'discontinued': False, # replaced by Accelerometer Bricklet 2.0
+    'discontinued': True, # replaced by Accelerometer Bricklet 2.0
     'features': [
         'device',
         'bricklet_get_identity'

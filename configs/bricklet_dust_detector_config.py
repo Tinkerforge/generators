@@ -24,7 +24,7 @@ com = {
     },
     'released': True,
     'documented': True,
-    'discontinued': False, # selling remaining stock, replaced by Particulate Matter Bricklet
+    'discontinued': True, # replaced by Particulate Matter Bricklet
     'features': [
         'device',
         'bricklet_get_identity'

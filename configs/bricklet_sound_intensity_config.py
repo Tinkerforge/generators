@@ -24,7 +24,7 @@ com = {
     },
     'released': True,
     'documented': True,
-    'discontinued': False, # selling remaining stock, replaced by Sound Pressure Level Bricklet
+    'discontinued': True, # replaced by Sound Pressure Level Bricklet
     'features': [
         'device',
         'bricklet_get_identity'

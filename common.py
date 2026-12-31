@@ -1721,7 +1721,7 @@ def subgenerate(root_dir, language, internal, generator_class, config_name):
                             {'en': 'For Firmware Developers: JTAG and serial console',
                              'de': 'Für Firmware Entwickler: JTAG und serielle Konsole'}))
 
-        bricklet_infos.append((None, 'Bricklet', 'Breakout Bricklet', 'Breakout', 'breakout_bricklet', 'Breakout', None, 'breakout-bricklet', None, False, False, True, True, False, False, None,
+        bricklet_infos.append((None, 'Bricklet', 'Breakout Bricklet', 'Breakout', 'breakout_bricklet', 'Breakout', None, 'breakout-bricklet', None, False, False, True, True, True, False, None,
                                {'en': 'Makes all Bricklet signals available',
                                 'de': 'Macht alle Bricklet Signale zugänglich'}))
 

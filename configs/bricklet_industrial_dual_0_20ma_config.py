@@ -24,7 +24,7 @@ com = {
     },
     'released': True,
     'documented': True,
-    'discontinued': False, # selling remaining stock, replaced by Industrial Dual 0-20mA Bricklet 2.0
+    'discontinued': True, # replaced by Industrial Dual 0-20mA Bricklet 2.0
     'features': [
         'device',
         'bricklet_get_identity'
